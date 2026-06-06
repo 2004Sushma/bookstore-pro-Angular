@@ -1,0 +1,15 @@
+<h2>Book List</h2>
+
+<div *ngFor="let book of books">
+  <h3>{{ book.title | uppercase }}</h3>
+
+  <p>Price: {{ book.price | currency:'INR' }}</p>
+
+  <p>Discount Price: {{ book.price | discount }}</p>
+
+  <p>Published: {{ book.publishDate | date }}</p>
+
+  <p>{{ book.description | slice:0:50 }}</p>
+
+  <hr>
+</div>

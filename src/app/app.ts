@@ -1,12 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { BookChildComponent } from './components/book-child/book-child';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [BookChildComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('bookstore-pro');
 }
